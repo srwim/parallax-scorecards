@@ -20,7 +20,7 @@ parallax verify scorecards/<app>/<version>/<date>/scorecard.json
 
 Or without Parallax: the signature is ECDSA P-256 over SHA-256 of `scorecard.json` (IEEE P1363 form), and `evidence_sha256` inside it is the SHA-256 of `evidence.zip`. `site/build.py` does both checks in about twenty lines.
 
-Signing key fingerprint (SHA-256 of the public key): published on the site footer and at https://arok.ai once the key is created.
+Signing key fingerprint (SHA-256 of the public key): `D97CC81CD76820A55A6DD5B9BB2B157220376B6F874BBB21910E161F68E0ECBF`, also shown in the site footer.
 
 ## History is the audit trail
 
