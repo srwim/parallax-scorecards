@@ -1,0 +1,19 @@
+{
+  "app": "AROK Monitor",
+  "claim": {
+    "text": "No cloud, no telemetry, no account.",
+    "url": "https://github.com/srwim/AROK-monitor#readme"
+  },
+  "vendor_domains": ["arok.ai", "github.com"],
+  "disclosed_domains": [
+    "api.github.com",
+    "github.com",
+    "githubusercontent.com",
+    "huggingface.co",
+    "hf.co",
+    "api.anthropic.com"
+  ],
+  "disclosed_source": "https://github.com/srwim/AROK-monitor#network-activity",
+  "claim_contradicted": false,
+  "reviewed": "2026-12-18"
+}

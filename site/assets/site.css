@@ -1,0 +1,31 @@
+@font-face { font-family: 'young-serif'; src: url(fonts/young-serif.woff2) format('woff2'); font-display: swap; }
+@font-face { font-family: 'schibsted-grotesk'; src: url(fonts/schibsted-grotesk.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'jetbrains-mono'; src: url(fonts/jetbrains-mono.woff2) format('woff2'); font-display: swap; }
+:root {
+  --ground: oklch(95.5% 0.012 85); --raised: oklch(98% 0.008 85); --ink: oklch(22% 0.02 155);
+  --ink-quiet: oklch(45% 0.015 155); --rule: oklch(86% 0.012 85); --forest: oklch(34% 0.06 155);
+  --leak: oklch(58% 0.19 35);
+}
+* { box-sizing: border-box; }
+html { background: var(--ground); color: var(--ink); }
+body { margin: 0; font: 300 16px/1.55 'schibsted-grotesk', 'Segoe UI', system-ui, sans-serif; }
+main { max-width: 820px; margin: 0 auto; padding: 56px 24px 72px; }
+p, li { max-width: 70ch; }
+a { color: var(--forest); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+h1, h2, h3 { font-family: 'young-serif', Georgia, serif; font-weight: 400; letter-spacing: -0.01em; }
+h1 { font-size: clamp(34px, 6vw, 48px); line-height: 1.08; margin: 0; }
+h2 { font-size: 24px; margin: 48px 0 8px; }
+h3 { font-size: 19px; margin: 32px 0 6px; }
+.context { margin: 0 0 14px; color: var(--ink-quiet); font-size: 14px; }
+.lead { color: var(--ink-quiet); font-size: 17px; margin: 14px 0 32px; }
+.mono, code { font-family: 'jetbrains-mono', Consolas, monospace; font-size: 13.5px; font-weight: 400; overflow-wrap: anywhere; }
+.table { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 12px 0; }
+th { text-align: left; font-weight: 600; font-size: 13px; color: var(--ink-quiet); padding: 0 12px 8px 0; border-bottom: 1px solid var(--ink); }
+td { padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+td.grade { font: 400 22px/1 'young-serif', Georgia, serif; }
+td.grade.leak { color: var(--leak); }
+.empty { color: var(--ink-quiet); }
+ul.links { padding-left: 20px; }
+footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--ink-quiet); font-size: 14px; }
