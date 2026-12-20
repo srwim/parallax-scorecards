@@ -4,16 +4,22 @@
     "text": "No cloud, no telemetry, no account.",
     "url": "https://github.com/srwim/AROK-monitor#readme"
   },
-  "vendor_domains": ["arok.ai", "github.com"],
+  "vendor_domains": [
+    "arok.ai",
+    "github.com"
+  ],
   "disclosed_domains": [
     "api.github.com",
     "github.com",
     "githubusercontent.com",
     "huggingface.co",
     "hf.co",
-    "api.anthropic.com"
+    "api.anthropic.com",
+    "substrate.office.com",
+    "dns.google",
+    "crl3.digicert.com"
   ],
   "disclosed_source": "https://github.com/srwim/AROK-monitor#network-activity",
   "claim_contradicted": false,
-  "reviewed": "2026-12-18"
+  "reviewed": "2026-12-19"
 }
