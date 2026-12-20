@@ -1,0 +1,76 @@
+{
+  "schema": 2,
+  "session": {
+    "session": "s-20261220-053319-727c5a",
+    "app": {
+      "name": "AROK Monitor",
+      "version": "2.3.2",
+      "exe": "AROK.exe",
+      "sha256": "6526e9f0b156583a15c40b02fa3fd81a00dc3886f2d6c7af9256a5087cd373e3"
+    },
+    "started": "2026-12-20T05:33:24.1885079+00:00",
+    "ended": "2026-12-20T05:59:41.3005768+00:00",
+    "mode": "deep",
+    "parallax_version": "0.1.0",
+    "ruleset_version": "2026.12.3",
+    "claim": {
+      "text": "No cloud, no telemetry, no account.",
+      "url": "https://github.com/srwim/AROK-monitor#readme"
+    },
+    "vendor_domains": [
+      "arok.ai",
+      "github.com"
+    ],
+    "disclosed_domains": [
+      "api.github.com",
+      "github.com",
+      "githubusercontent.com",
+      "huggingface.co",
+      "hf.co",
+      "api.anthropic.com",
+      "substrate.office.com",
+      "dns.google",
+      "crl3.digicert.com"
+    ],
+    "claim_contradicted": false,
+    "status": "complete"
+  },
+  "status": "complete",
+  "grade": "A",
+  "reason": "Session s-20261220-053319-727c5a contained no records that lower the grade.",
+  "outcome": "no_match",
+  "claim_review_required": false,
+  "destinations": [
+    {
+      "host": "api.github.com",
+      "category": "unknown",
+      "connections": 4,
+      "bytes_out": 3256,
+      "bytes_in": 35230
+    },
+    {
+      "host": "dns.google",
+      "category": "dns",
+      "connections": 2,
+      "bytes_out": 6855,
+      "bytes_in": 12492
+    },
+    {
+      "host": "substrate.office.com",
+      "category": "unknown",
+      "connections": 1,
+      "bytes_out": 12688,
+      "bytes_in": 28261
+    },
+    {
+      "host": "crl3.digicert.com",
+      "category": "unknown",
+      "connections": 1,
+      "bytes_out": 151,
+      "bytes_in": 502
+    }
+  ],
+  "hits": [],
+  "opaque": [],
+  "evidence_sha256": "BAA5C426D14B5EF8566F0B4E01BCAF92FB0DB586EFD2165239EC1982A7FC0DEC"
+}
